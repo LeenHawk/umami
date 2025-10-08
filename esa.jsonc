@@ -1,0 +1,6 @@
+{
+  "name": "umami",
+  "entry": "src/index.ts",
+  "dev": { "port": 3000 },
+  "installCommand": ""
+}
